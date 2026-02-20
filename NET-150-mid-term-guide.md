@@ -15,7 +15,9 @@
   * ping: will ping entered IP address.
   * tracert: will tell you number of hops to get to entered IP address.
 * OSI Model layers
-  * Layer 7 (Application) - Interacts directly with software applications, enabling network services (e.g., HTTP, FTP, SMTP)
+  * Layer 7 (Application) - Interacts directly with software applica
+[VLSM-Table.pdf](https://github.com/user-attachments/files/25445578/VLSM-Table.pdf)
+tions, enabling network services (e.g., HTTP, FTP, SMTP)
   * Layer 6 (Presentation) - Formats, encrypts, and compresses data for the application layer to ensure it is readable.
   * Layer 5 (Session) - Manages, maintains, and terminates connections (sessions) between local and remote applications.
   * Layer 4 (Transport) - Handles end-to-end communication, flow control, and error correction (e.g., TCP, UDP).
