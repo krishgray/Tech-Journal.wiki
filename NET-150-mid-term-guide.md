@@ -15,9 +15,7 @@
   * ping: will ping entered IP address.
   * tracert: will tell you number of hops to get to entered IP address.
 * OSI Model layers
-  * Layer 7 (Application) - Interacts directly with software applica
-[VLSM-Table.pdf](https://github.com/user-attachments/files/25445578/VLSM-Table.pdf)
-tions, enabling network services (e.g., HTTP, FTP, SMTP)
+  * Layer 7 (Application) - Interacts directly with software applications, enabling network services (e.g., HTTP, FTP, SMTP)
   * Layer 6 (Presentation) - Formats, encrypts, and compresses data for the application layer to ensure it is readable.
   * Layer 5 (Session) - Manages, maintains, and terminates connections (sessions) between local and remote applications.
   * Layer 4 (Transport) - Handles end-to-end communication, flow control, and error correction (e.g., TCP, UDP).
@@ -40,7 +38,7 @@ tions, enabling network services (e.g., HTTP, FTP, SMTP)
   * a unique 32-bit numeric identifier assigned to every device (computer, phone, printer, server) connected to a network. (0.0.0.0-255.255.255.255)
 * Role of subnet mask
   * A subnet mask is a 32-bit number used to divide an IP address into distinct network and host components, allowing devices to determine if a destination is on the local network or requires routing. It enables network segmentation for improved security, reduced broadcast traffic, and better network organization. (0.0.0.0-255.255.255.255)
-* Simple subnetting
+* Simple subnetting [VLSM-Table.pdf](https://github.com/user-attachments/files/25445578/VLSM-Table.pdf)
   * Selecting the correct subnet mask
   * Identifying the Network Address (all 0's in Host ID)
   * Identifying the Broadcast Address (all 1's in the Host ID)
