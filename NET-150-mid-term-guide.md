@@ -29,7 +29,7 @@
 * Network Switch
   * Layer 2 device that caches MAC addresses to their destination to optimize traffic.
 * Broadcast Domain
-  * Layer 2 device that caches MAC addresses to their destination to optimize traffic.
+  * a logical division of a computer network where all connected devices receive broadcast traffic (data frames) sent by any member, typically bounded by routers or virtual LANs (VLANs) F
 * Default Gateway
   * a network node—typically a router—that serves as the access point or "exit door" for data traveling from a local network to external destinations, such as the internet
 * Purpose and function of ARP
